@@ -1,6 +1,6 @@
 # YouTube Transcript Studio: privacy policy (1.3.0)
 
-**Effective date:** `[December 28, 2026]`
+**Effective date:** December 28, 2026
 
 YouTube Transcript Studio (also listed as Transcript Studio for YouTube) helps you read, search, copy, and save YouTube video transcripts and view public video/channel creator metrics. It does not require an account or API key.
 
@@ -22,4 +22,4 @@ When you click **Save**, the extension stores the transcript, available cue time
 You can delete any saved video or entire channel at any time from the **Saved** tab. Removing the extension deletes its local storage. Files you previously exported and text you copied remain on your device until you remove them.
 
 ## Contact
-For support or privacy questions, contact: `[REPLACE_WITH_PUBLIC_SUPPORT_EMAIL_OR_GITHUB_ISSUES_URL]`
+For support or privacy questions, open an issue at: https://github.com/mxtmohit09/extprivacy/issues
